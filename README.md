@@ -29,7 +29,7 @@
 
 1. 从 [Releases](<你的GitHub链接>/releases) 下载最新的 `microWebView.exe` 。
 2. 将你的网页文件（如 `index.html` 及同目录资源）放在与 `microWebView.exe` 同一文件夹下。
-3. 双击 `MathSlide.exe`，即刻全屏演示！
+3. 双击 `microWebView.exe`，即刻全屏演示！
 
 ### 命令行参数 (CLI)
 ```bash

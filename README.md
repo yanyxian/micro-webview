@@ -1,11 +1,11 @@
-# 🚀 MathSlide (轻量级 HTML 演示器 / Lightweight HTML Presenter)
+# 🚀 microWebView (轻量级 HTML 演示器 / Lightweight HTML Presenter)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)]()
 [![C++](https://img.shields.io/badge/C++-Pure_C_Style-purple.svg)]()
 [![Size](https://img.shields.io/badge/Size-79KB-success.svg)]()
 [![License](https://img.shields.io/badge/License-MIT-green.svg)]()
 
-**MathSlide** 是一个基于纯 C 风格、C++ 与原生 Win32 API 编写的极简、超轻量级本地 HTML 演示器。
+**microWebView** 是一个基于纯 C 风格、C++ 与原生 Win32 API 编写的极简、超轻量级本地 HTML 演示器。
 
 它最初是为了在一个初中数学分享会上，完美、流畅、离线地展示基于 `Reveal.js`、`KaTeX` 和 `SVG` 制作的互动幻灯片而诞生的。为了彻底摆脱校园老旧电脑的卡顿浏览器和杀毒软件拦截，它被逼成了一台**极致的轻量化单文件机器**。
 
@@ -27,8 +27,8 @@
 
 ## 🛠️ 快速上手 (Usage)
 
-1. 从 [Releases](<你的GitHub链接>/releases) 下载最新的 `MathSlide.zip` 并解压。
-2. 将你的网页文件（如 `index.html` 及同目录资源）放在与 `MathSlide.exe` 同一文件夹下。
+1. 从 [Releases](<你的GitHub链接>/releases) 下载最新的 `microWebView.exe` 。
+2. 将你的网页文件（如 `index.html` 及同目录资源）放在与 `microWebView.exe` 同一文件夹下。
 3. 双击 `MathSlide.exe`，即刻全屏演示！
 
 ### 命令行参数 (CLI)

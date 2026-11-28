@@ -38,3 +38,33 @@ MathSlide.exe <文件.html>         # 强行加载指定的 HTML 文件
 MathSlide.exe <文件夹>            # 强行加载指定文件夹内的 index.html
 MathSlide.exe <路径> -f           # 无边框全屏模式启动
 MathSlide.exe -c "dark.ini"       # 加载指定的配置文件
+```
+
+### ini配置格式
+```ini
+[App]
+; 窗口标题（如果不写，默认取 exe 的文件名）
+Title = 我的专属微型浏览器
+
+; 是否开启暗黑模式（1 开启，0 关闭）
+DarkMode = 1
+
+; 是否默认全屏启动（1 开启，0 关闭）
+Fullscreen = 0
+
+; 窗口图标路径（支持相对路径，比如 icon.ico，如果不写则默认用 exe 的图标）
+Icon = 
+
+; 启动目标（这是最核心的配置，支持多路线用 | 隔开）
+; 路线1：写具体的 HTML 文件名，比如 index.html
+; 路线2：写 {exe}.html，它会自动替换成 exe 的名字（比如 WebViewHost.html）
+; 路线3：写 showlist，它会把当前目录当成一个文件服务器，直接生成一个目录浏览网页！
+; 路线4：写 https://www.baidu.com，直接当微型浏览器用
+StartUrl = index.html | showlist
+
+; 资源目录（如果你的前端在 dist 文件夹里，可以写 dist）
+ResourceDir = 
+
+; 缓存目录（如果不写，默认在 C盘临时目录 下按路径哈希生成，写在这里方便你固定路径）
+CacheDir = 
+```

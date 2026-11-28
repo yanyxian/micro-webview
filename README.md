@@ -1,4 +1,4 @@
-# 🚀 microWebView (轻量级 HTML 演示器 / Lightweight HTML Presenter)
+# 🚀 microWebView (极简 Windows 微型浏览器 / Web 套壳容器 / 轻量级 HTML 演示器 / Lightweight HTML Presenter)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)]()
 [![C++](https://img.shields.io/badge/C++-Pure_C_Style-purple.svg)]()
